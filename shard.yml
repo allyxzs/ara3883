@@ -1,0 +1,10 @@
+name: ara3883
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Document Barriers Diary — local diary of barriers and wins in accessible documents with a timeline (ARA 3883, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3883:
+    main: src/main.cr
