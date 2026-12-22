@@ -1,0 +1,33 @@
+{
+ "n": 3883,
+ "name": "Document Barriers Diary",
+ "function": "local diary of barriers and wins in accessible documents with a timeline",
+ "palette": "#7dd3fc",
+ "layout": "grid",
+ "port": 38830,
+ "defaults": [
+  42.0,
+  9.0,
+  16.0,
+  30.0
+ ],
+ "result": [
+  21.43,
+  38.1,
+  1.4,
+  7.0
+ ],
+ "inputs": [
+  "Diary entries",
+  "Barriers recorded",
+  "Wins recorded",
+  "Days covered"
+ ],
+ "outputs": [
+  "Barrier share of entries (%)",
+  "Win share of entries (%)",
+  "Entries per day",
+  "Net wins minus barriers"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M66 8 L28 68 H56 L46 112 L92 48 H62Z\" fill=\"#7dd3fc\"/><circle cx=\"60\" cy=\"60\" r=\"52\" fill=\"none\" stroke=\"#7dd3fc\" stroke-width=\"5\" stroke-dasharray=\"10 8\" opacity=\".65\"/></svg>"
+}
